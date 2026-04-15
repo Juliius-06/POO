@@ -23,4 +23,15 @@ public class Producto {
             System.out.println("Stock actualizado. Nuevo stock de " + nombre + ": " + stock);
         }
     }
+    Producto() {}
+
+    Producto(String nombre, double precio, int stock) {
+        this.nombre = nombre;
+        this.precio = precio;
+        this.stock = stock;
+    }
+    public static Producto crearProductoBasico(String nombre, double precio) {
+        // Crea un producto con un stock inicial predeterminado de 0
+        return new Producto(nombre, precio, 0);
+    }
 }

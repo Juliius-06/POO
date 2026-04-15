@@ -1,7 +1,7 @@
 package BloqueA;
 
 public class Estudiante {
-    String nombre;
+    public String nombre;
     int codigo;
     int semestre;
 
@@ -13,5 +13,17 @@ public class Estudiante {
             this.semestre = nuevoSemestre;
             System.out.println(nombre + " ahora está en el semestre: " + semestre);
         }
+    }
+    public Estudiante() {
+    }
+
+    public Estudiante(String nombre) {
+        this.nombre = nombre;
+    }
+
+    public Estudiante(String nombre, String codigo, int semestre) {
+        this.nombre = nombre;
+        this.codigo = codigo;
+        this.semestre = semestre;
     }
 }

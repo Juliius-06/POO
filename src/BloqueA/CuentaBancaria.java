@@ -25,4 +25,9 @@ public class CuentaBancaria {
             System.out.println("Error: Saldo insuficiente o valor no válido.");
         }
     }
+    CuentaBancaria(String numero, String titular, double saldoInicial) {
+        this.numero = numero;
+        this.titular = titular;
+        this.saldo = saldoInicial;
+    }
 }

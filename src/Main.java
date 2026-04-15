@@ -7,10 +7,20 @@ public class Main {
         Estudiante est1 = new Estudiante();
 
         est1.nombre = "Julian Robles";
-       est1.codigo = "75024100";
+        est1.codigo = "75024100";
         est1.semestre = 2;
 
         est1.mostrarInfo();
+
+        Estudiante e1 = new Estudiante();
+
+        Estudiante e2 = new Estudiante("Julian Robles");
+
+        Estudiante e3 = new Estudiante("Maria Lopez", "75024100", 2);
+
+        e1.mostrarInfo();
+        e2.mostrarInfo();
+        e3.mostrarInfo();
     }
     //VEHICULO
     Vehiculo auto1 = new Vehiculo();
@@ -25,6 +35,26 @@ public class Main {
 
 auto1.mostrarEstado();
 auto2.mostrarEstado();
+
+    // Creación de tres objetos de la misma clase
+    Vehiculo v1 = new Vehiculo();
+    v1.marca = "Toyota";
+    v1.modelo = "Corolla";
+    v1.velocidadActual = 0;
+
+    Vehiculo v2 = new Vehiculo();
+    v2.marca = "Mazda";
+    v2.modelo = "CX-5";
+    v2.velocidadActual = 80;
+
+    Vehiculo v3 = new Vehiculo();
+    v3.marca = "Tesla";
+    v3.modelo = "Model 3";
+    v3.velocidadActual = 120;
+
+    // EXPLICACIÓN (Ejercicio 20):
+    // Comparten: La estructura y el comportamiento (todos tienen marca, modelo y velocidad).
+    // Se diferencian: En su ESTADO (los valores específicos de sus atributos) y su IDENTIDAD (v1, v2 y v3 ocupan espacios de memoria distintos)
 
 //PRODUCTO
     //Proucto #1
@@ -49,6 +79,8 @@ Producto prod1 = new Producto();
         prod1.mostrarProducto();
         prod2.mostrarProducto();
         prod3.mostrarProducto();
+    Producto p1 = Producto.crearProductoBasico("Teclado", 50.0);
+    Producto p2 = Producto.crearProductoBasico("Mouse", 25.0);
 
  //Mascota
  Mascota miPerro = new Mascota();
@@ -76,5 +108,39 @@ CuentaBancaria cuentaA = new CuentaBancaria();
 cuentaA.mostrarCuenta();
 cuentaB.mostrarCuenta();
 
+    CuentaBancaria c1 = new CuentaBancaria("001", "Julian Robles", 500.0);
+    CuentaBancaria c2 = new CuentaBancaria("002", "Maria Lopez", 1200.0);
+    CuentaBancaria c3 = new CuentaBancaria("003", "Pedro Perez", 300.0);
+
+c1.mostrarCuenta();
+c2.mostrarCuenta();
+c3.mostrarCuenta();
+
+//Libro
+Libro L1 = new Libro(); L1.titulo = "Rayuela"; L1.autor = "Julio Cortázar"; L1.paginas = 600;
+    Libro L2 = new Libro(); L2.titulo = "Cien Años de Soledad"; L2.autor = "Gabo"; L2.paginas = 496;
+    Libro L3 = new Libro(); L3.titulo = "Clean Code"; L3.autor = "Robert Martin"; L3.paginas = 464;
+    Libro L4 = new Libro(); L4.titulo = "Don Quijote"; L4.autor = "Cervantes"; L4.paginas = 1032;
+
+        L1.mostrarInfo();
+        L2.mostrarInfo();
+        L3.mostrarInfo();
+        L4.mostrarInfo();
+    Libro libroVacio = new Libro();
+    libroVacio.titulo = "Rayuela";
+
+    Libro libroConDatos = new Libro("Cien Años de Soledad", "Gabo", 496);
+
+        libroVacio.mostrarInfo();
+        libroConDatos.mostrarInfo();
+    Libro original = new Libro("Rayuela", "Julio Cortázar", 600);
+
+    // Creación de la copia usando el constructor copia
+    Libro copia = new Libro(original);
+
+original.mostrarInfo();
+copia.mostrarInfo();
+
 }
+
 
