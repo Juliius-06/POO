@@ -1,4 +1,5 @@
 import BloqueA.*;
+import BloqueK.Pedido;
 
 
 public class Main {
@@ -140,7 +141,24 @@ Libro L1 = new Libro(); L1.titulo = "Rayuela"; L1.autor = "Julio Cortázar"; L1.
 
 original.mostrarInfo();
 copia.mostrarInfo();
+   // Curso
+    Curso curso1 = new Curso();
+    curso1.nombreCurso = "Programación OO";
+    curso1.cupos = 30;
 
+    Curso curso2 = new Curso();
+    curso2.nombreCurso = "Bases de Datos";
+    curso2.cupos = 25;
+    //Pedido
+    Pedido p1 = new Pedido(101, "Ana García", 50000);
+    Pedido p2 = new Pedido(102, "Luis Pérez", 120000);
+    Pedido p3 = new Pedido(103, "Marta Ruiz", 75000);
+
+        p2.aplicarDescuento(10);
+
+        //Objetos: p1, p2 y p3.
+        //Atributos: Identificadores únicos (101, 102, 103), nombres de clientes y montos económicos.
+        //Comportamiento: El objeto p2 modificó su estado interno al ejecutar aplicarDescuento, reduciendo su monto a 108,000, mientras los otros objetos permanecieron intactos.
 }
 
 
